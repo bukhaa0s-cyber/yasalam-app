@@ -20,8 +20,19 @@
 <style>:root{--b1:#FBFAF6;--b2:#F5F1E6;--hbg:linear-gradient(180deg,#FBFAF6 0%,#FBFAF6 45%,#f4f2e6 100%);--fg:#17392C;--muted:#5E6B63;--hair:rgba(23,57,44,.1);--navbg:rgba(251,250,246,.78);--eb:#A9873F;--lk:#1A5B42;--pbg:#1A5B42;--ptx:#fff}</style>
 <script>document.documentElement.classList.add('js')</script>
 <script src="lang.js"></script>
+<style id="store-badges">
+.badge{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 18px 0 16px;border-radius:14px;background:#0B0B12;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22),0 10px 24px -14px rgba(0,0,0,.6);transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s;text-decoration:none}
+.badge:hover{transform:translateY(-2px)}.badge:active{transform:scale(.97)}
+.badge svg{width:26px;height:26px;flex:none}
+.badge .t{display:flex;flex-direction:column;line-height:1.1;text-align:start}
+.badge small{font-size:.68em;opacity:.85;font-weight:500;color:#fff}
+.badge b{font-size:1.18em;font-weight:600;letter-spacing:-.01em;direction:ltr;unicode-bidi:isolate;color:#fff}
+html[data-l='ar'] .badge b{text-align:right}
+</style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path fill="#00A0FF" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#00D26A" d="M3.6 1.8 13.8 12 17 8.8 5 1.9c-.5-.3-1-.3-1.4-.1z"/><path fill="#FF3A44" d="M3.6 22.2 13.8 12l3.2 3.2-12 6.9c-.5.3-1 .3-1.4.1z"/><path fill="#FFD500" d="M17 8.8 13.8 12l3.2 3.2 3.6-2.1c.9-.5.9-1.7 0-2.2z"/></symbol></svg>
+
 
 <header class="nav"><div class="wrap">
   <div class="crumb">
@@ -42,7 +53,7 @@
   <p class="name rv"><span class="ar">ياسلام: أذكار ومواقيت</span><span class="en">YaSalam: Adhkar &amp; Prayer</span></p>
   <h1 class="rv"><span class="ar">أذكارك ومواقيت صلاتك.</span><span class="en">Your adhkar and prayer times.</span></h1>
   <p class="sub rv"><span class="ar">تطبيق هادئ مستوحى من الروضة الشريفة. مجاني، وبلا إعلانات.</span><span class="en">A calm app inspired by Al-Rawdah al-Sharifah. Free, with no ads.</span></p>
-  <div class="cta rv"><a class="pill" href="https://apps.apple.com/app/id6829678476" rel="noopener"><span class="ar">حمّله من App Store</span><span class="en">Get it on the App Store</span></a><a class="pill" href="https://play.google.com/store/apps/details?id=com.bukhari.yasalam" rel="noopener"><span class="ar">حمّله من Google Play</span><span class="en">Get it on Google Play</span></a><a class="go" href="#more"><span class="ar">شاهد المزايا</span><span class="en">See what’s inside</span></a><a class="go" href="support.html"><span class="ar">الدعم والأسئلة</span><span class="en">Support &amp; FAQ</span></a></div>
+  <div class="cta rv"><a class="badge" href="https://apps.apple.com/app/id6829678476" rel="noopener"><svg><use href="#i-apple"/></svg><span class="t"><small><span class="ar">حمّله من</span><span class="en">Download on the</span></small><b>App Store</b></span></a><a class="badge" href="https://play.google.com/store/apps/details?id=com.bukhari.yasalam" rel="noopener"><svg><use href="#i-play"/></svg><span class="t"><small><span class="ar">احصل عليه من</span><span class="en">Get it on</span></small><b>Google Play</b></span></a><a class="go" href="#more"><span class="ar">شاهد المزايا</span><span class="en">See what’s inside</span></a><a class="go" href="support.html"><span class="ar">الدعم والأسئلة</span><span class="en">Support &amp; FAQ</span></a></div>
   <p class="status rv"><i></i><span class="ar">متاح الآن على App Store وGoogle Play</span><span class="en">Available now on the App Store and Google Play</span></p>
   <div class="phone rv"><img src="shots/phone/ar-1.jpg" alt="الشاشة الرئيسية" width="516" height="826" loading="lazy"></div>
 </section>
@@ -84,7 +95,7 @@
 <section class="closing">
   <h2 class="rv"><span class="ar">ابدأ اليوم.</span><span class="en">Start today.</span></h2>
   <p class="rv"><span class="ar">مجاناً، وبلا إعلانات.</span><span class="en">Free, with no ads.</span></p>
-  <div class="cta rv"><a class="pill" href="https://apps.apple.com/app/id6829678476" rel="noopener"><span class="ar">حمّله من App Store</span><span class="en">Get it on the App Store</span></a><a class="pill" href="https://play.google.com/store/apps/details?id=com.bukhari.yasalam" rel="noopener"><span class="ar">حمّله من Google Play</span><span class="en">Get it on Google Play</span></a></div>
+  <div class="cta rv"><a class="badge" href="https://apps.apple.com/app/id6829678476" rel="noopener"><svg><use href="#i-apple"/></svg><span class="t"><small><span class="ar">حمّله من</span><span class="en">Download on the</span></small><b>App Store</b></span></a><a class="badge" href="https://play.google.com/store/apps/details?id=com.bukhari.yasalam" rel="noopener"><svg><use href="#i-play"/></svg><span class="t"><small><span class="ar">احصل عليه من</span><span class="en">Get it on</span></small><b>Google Play</b></span></a></div>
   
 </section>
 </main>
